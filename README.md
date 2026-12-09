@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,971 · **Forks**: 94 · **Open issues**: 34 · **Contributors**: 18
+- **Stars**: 2,970 · **Forks**: 94 · **Open issues**: 34 · **Contributors**: 18
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-09 | 0 | 1 | 1 | 0 | 0 | 1 |
-| 90d | 2026-09-09 | 0 | 1 | 2 | 0 | 0 | 1 |
-| last180d | 2026-06-11 | 0 | 2 | 18 | 0 | 0 | 2 |
-| 360d | 2025-12-13 | 0 | 2 | 18 | 0 | 0 | 2 |
-| last720d | 2024-12-18 | 0 | 6 | 18 | 0 | 1 | 6 |
+| 30d | 2026-11-09 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-10 | 0 | 1 | 1 | 0 | 0 | 1 |
+| 90d | 2026-09-10 | 0 | 1 | 2 | 0 | 0 | 1 |
+| last180d | 2026-06-12 | 0 | 2 | 18 | 0 | 0 | 2 |
+| 360d | 2025-12-14 | 0 | 2 | 18 | 0 | 0 | 2 |
+| last720d | 2024-12-19 | 0 | 6 | 18 | 0 | 1 | 6 |
 
 ## Release assets
 
@@ -76,6 +76,21 @@ Lowest-scoring checks:
 | [kmon-1.7.1-x86_64-unknown-linux-musl.tar.gz.sha512](https://github.com/orhun/kmon/releases/download/v1.7.1/kmon-1.7.1-x86_64-unknown-linux-musl.tar.gz.sha512) | 174 B | `native/linux/x64/musl` |
 | [kmon-1.7.1-x86_64-unknown-linux-musl.tar.gz.sig](https://github.com/orhun/kmon/releases/download/v1.7.1/kmon-1.7.1-x86_64-unknown-linux-musl.tar.gz.sig) | 310 B | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **86** distros on [repology.org](https://repology.org/project/kmon). **48** are ✅ on the latest upstream release, **34** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.7.1` | ✅ latest |
+| Debian 14 | `1.7.1` | ✅ latest |
+| Debian 13 | `1.6.5` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.7.1` | ✅ latest |
+| Ubuntu 24.04 LTS | `1.6.0` | ⚠️ outdated |
+| Arch | `1.7.1` | ✅ latest |
+| Nix unstable | `1.7.1` | ✅ latest |
+| Alpine edge | `1.7.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for kmon lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kmon` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -85,4 +100,4 @@ Install metadata for kmon lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:19:10Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:12:50Z._
