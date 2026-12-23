@@ -1,14 +1,141 @@
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: kmon
-  binname: kmon
-  visiblename: kmon
+- repo: deepin_23
+  subrepo: main
+  srcname: rust-kmon
+  binnames:
+    - kmon
+  visiblename: rust-kmon
+  version: 1.6.5
+  origversion: 1.6.5-1
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - stephanlachnit@debian.org
+  categories:
+    - misc
+- repo: deepin_25
+  subrepo: main
+  srcname: rust-kmon
+  binnames:
+    - kmon
+  visiblename: rust-kmon
+  version: 1.6.5
+  origversion: 1.6.5-1
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - stephanlachnit@debian.org
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: rust-kmon
+  binnames:
+    - kmon
+  visiblename: rust-kmon
   version: 1.7.1
-  origversion: 1.7.1-1
+  origversion: 1.7.1+ds-1
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - carl.keinath@gmail.com
+  categories:
+    - misc
+- repo: gentoo_ovl_guru
+  srcname: app-misc/kmon
+  visiblename: app-misc/kmon
+  version: 1.7.1
+  origversion: null
   status: newest
   summary: Linux kernel manager and activity monitor
+  maintainers:
+    - kostadinshishmanov@protonmail.com
   licenses:
-    - GPL3
+    - GPL-3
+    - 0BSD
+    - Apache-2.0
+    - Boost-1.0
+    - ISC
+    - MIT
+    - Unicode-3.0
+  categories:
+    - app-misc
+- repo: gentoo_ovl_guru
+  srcname: app-misc/kmon
+  visiblename: app-misc/kmon
+  version: 1.6.5
+  origversion: null
+  status: legacy
+  summary: Linux kernel manager and activity monitor
+  maintainers:
+    - kostadinshishmanov@protonmail.com
+  licenses:
+    - GPL-3
+    - Apache-2.0
+    - Boost-1.0
+    - ISC
+    - MIT
+    - Unicode-DFS-2016
+  categories:
+    - app-misc
+- repo: kali_rolling
+  subrepo: main
+  srcname: rust-kmon
+  binnames:
+    - kmon
+  visiblename: rust-kmon
+  version: 1.7.1
+  origversion: 1.7.1+ds-1
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - carl.keinath@gmail.com
+  categories:
+    - misc
+- repo: liguros_stable
+  srcname: app-misc/kmon
+  visiblename: app-misc/kmon
+  version: 1.7.1
+  origversion: null
+  status: newest
+  summary: Linux kernel manager and activity monitor
+  maintainers:
+    - kostadinshishmanov@protonmail.com
+  licenses:
+    - GPL-3
+    - 0BSD
+    - Apache-2.0
+    - Boost-1.0
+    - ISC
+    - MIT
+    - Unicode-3.0
+  categories:
+    - app-misc
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: rust-kmon
+  binnames:
+    - kmon
+  visiblename: rust-kmon
+  version: 1.6.5
+  origversion: 1.6.5-1
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - stephanlachnit@debian.org
+  categories:
+    - admin
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: rust-kmon
+  binnames:
+    - kmon
+  visiblename: rust-kmon
+  version: 1.6.0
+  origversion: 1.6.0-2
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - stephanlachnit@debian.org
+  categories:
+    - misc
 - repo: raspbian_stable
   subrepo: main
   srcname: rust-kmon
@@ -37,48 +164,6 @@
     - carl.keinath@gmail.com
   categories:
     - misc
-- repo: nix_stable_24_05
-  srcname: kmon
-  visiblename: kmon
-  version: 1.6.5
-  origversion: null
-  status: outdated
-  summary: Linux Kernel Manager and Activity Monitor
-  maintainers:
-    - figsoda@pm.me
-    - mail@beyermatthias.de
-  licenses:
-    - GPL-3.0-only
-- repo: liguros_stable
-  srcname: app-misc/kmon
-  visiblename: app-misc/kmon
-  version: 1.7.1
-  origversion: null
-  status: newest
-  summary: Linux kernel manager and activity monitor
-  maintainers:
-    - kostadinshishmanov@protonmail.com
-  licenses:
-    - GPL-3
-    - 0BSD
-    - Apache-2.0
-    - Boost-1.0
-    - ISC
-    - MIT
-    - Unicode-3.0
-  categories:
-    - app-misc
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: kmon
-  binname: kmon
-  visiblename: kmon
-  version: 1.7.1
-  origversion: 1.7.1-1
-  status: newest
-  summary: Linux kernel manager and activity monitor
-  licenses:
-    - GPL3
 - repo: alpine_3_18
   subrepo: community
   srcname: kmon
@@ -209,20 +294,6 @@
     - omni+alpine@hack.org
   licenses:
     - GPL-3.0-or-later
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: rust-kmon
-  binnames:
-    - kmon
-  visiblename: rust-kmon
-  version: 1.6.5
-  origversion: 1.6.5-1
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - stephanlachnit@debian.org
-  categories:
-    - admin
 - repo: alpine_3_20
   subrepo: community
   srcname: kmon
@@ -755,7 +826,7 @@
     - kmon
   visiblename: rust-kmon
   version: 1.7.1
-  origversion: 1.7.1+dfsg-3
+  origversion: 1.7.1+ds-1
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -769,98 +840,7 @@
     - kmon
   visiblename: rust-kmon
   version: 1.7.1
-  origversion: 1.7.1+dfsg-3
-  status: newest
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - carl.keinath@gmail.com
-  categories:
-    - misc
-- repo: deepin_23
-  subrepo: main
-  srcname: rust-kmon
-  binnames:
-    - kmon
-  visiblename: rust-kmon
-  version: 1.6.5
-  origversion: 1.6.5-1
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - stephanlachnit@debian.org
-  categories:
-    - misc
-- repo: deepin_25
-  subrepo: main
-  srcname: rust-kmon
-  binnames:
-    - kmon
-  visiblename: rust-kmon
-  version: 1.6.5
-  origversion: 1.6.5-1
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - stephanlachnit@debian.org
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: rust-kmon
-  binnames:
-    - kmon
-  visiblename: rust-kmon
-  version: 1.7.1
-  origversion: 1.7.1+dfsg-3
-  status: newest
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - carl.keinath@gmail.com
-  categories:
-    - misc
-- repo: gentoo_ovl_guru
-  srcname: app-misc/kmon
-  visiblename: app-misc/kmon
-  version: 1.7.1
-  origversion: null
-  status: newest
-  summary: Linux kernel manager and activity monitor
-  maintainers:
-    - kostadinshishmanov@protonmail.com
-  licenses:
-    - GPL-3
-    - 0BSD
-    - Apache-2.0
-    - Boost-1.0
-    - ISC
-    - MIT
-    - Unicode-3.0
-  categories:
-    - app-misc
-- repo: gentoo_ovl_guru
-  srcname: app-misc/kmon
-  visiblename: app-misc/kmon
-  version: 1.6.5
-  origversion: null
-  status: legacy
-  summary: Linux kernel manager and activity monitor
-  maintainers:
-    - kostadinshishmanov@protonmail.com
-  licenses:
-    - GPL-3
-    - Apache-2.0
-    - Boost-1.0
-    - ISC
-    - MIT
-    - Unicode-DFS-2016
-  categories:
-    - app-misc
-- repo: kali_rolling
-  subrepo: main
-  srcname: rust-kmon
-  binnames:
-    - kmon
-  visiblename: rust-kmon
-  version: 1.7.1
-  origversion: 1.7.1+dfsg-3
+  origversion: 1.7.1+ds-1
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -933,6 +913,40 @@
   summary: Linux kernel manager and activity monitor
   licenses:
     - GPL3
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: kmon
+  binname: kmon
+  visiblename: kmon
+  version: 1.7.1
+  origversion: 1.7.1-1
+  status: newest
+  summary: Linux kernel manager and activity monitor
+  licenses:
+    - GPL3
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: kmon
+  binname: kmon
+  visiblename: kmon
+  version: 1.7.1
+  origversion: 1.7.1-1
+  status: newest
+  summary: Linux kernel manager and activity monitor
+  licenses:
+    - GPL3
+- repo: nix_stable_24_05
+  srcname: kmon
+  visiblename: kmon
+  version: 1.6.5
+  origversion: null
+  status: outdated
+  summary: Linux Kernel Manager and Activity Monitor
+  maintainers:
+    - figsoda@pm.me
+    - mail@beyermatthias.de
+  licenses:
+    - GPL-3.0-only
 - repo: nix_stable_24_11
   srcname: kmon
   visiblename: kmon
@@ -1023,20 +1037,6 @@
   visiblename: rust-kmon
   version: 1.6.5
   origversion: 1.6.5-1
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - stephanlachnit@debian.org
-  categories:
-    - misc
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: rust-kmon
-  binnames:
-    - kmon
-  visiblename: rust-kmon
-  version: 1.6.0
-  origversion: 1.6.0-2
   status: outdated
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -1136,7 +1136,7 @@
     - kmon
   visiblename: rust-kmon
   version: 1.7.1
-  origversion: 1.7.1+dfsg-3
+  origversion: 1.7.1+ds-1
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
