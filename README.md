@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,978 · **Forks**: 93 · **Open issues**: 34 · **Contributors**: 18
+- **Stars**: 2,977 · **Forks**: 93 · **Open issues**: 34 · **Contributors**: 18
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-11-02 | 0 | 1 | 1 | 0 | 0 | 1 |
-| 90d | 2026-10-03 | 0 | 1 | 1 | 0 | 0 | 1 |
-| last180d | 2026-07-05 | 0 | 2 | 18 | 0 | 0 | 2 |
-| 360d | 2026-01-06 | 0 | 2 | 18 | 0 | 0 | 2 |
-| last720d | 2025-01-11 | 0 | 5 | 18 | 0 | 1 | 6 |
+| 30d | 2026-12-03 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-11-03 | 0 | 1 | 1 | 0 | 0 | 1 |
+| 90d | 2026-10-04 | 0 | 1 | 1 | 0 | 0 | 1 |
+| last180d | 2026-07-06 | 0 | 2 | 18 | 0 | 0 | 2 |
+| 360d | 2026-01-07 | 0 | 2 | 18 | 0 | 0 | 2 |
+| last720d | 2025-01-12 | 0 | 5 | 18 | 0 | 1 | 5 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for kmon lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:38:09Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:06:07Z._
